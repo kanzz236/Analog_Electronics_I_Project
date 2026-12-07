@@ -43,15 +43,6 @@ Nhóm lựa chọn **phương án A – thuần phần cứng tương tự**, kh
 | Người 4 | Thiết kế tầng công suất MOSFET và ma trận LED 5×4 | Phần thiết kế khối hiển thị và công suất; phần lắp mạch | Sơ đồ mắc MOSFET và ma trận LED; tính điện trở hạn dòng; mạch lắp thực tế |
 | Cả nhóm | Ghép nối các khối, kiểm thử toàn hệ thống, đo đạc và hoàn thiện báo cáo | Phần kết quả, đánh giá, so sánh mô phỏng với thực tế và kết luận | Mạch hoàn chỉnh; bảng kết quả đo; nhận xét và báo cáo cuối cùng |
 
-### Cách phối hợp
-
-- Cả nhóm thống nhất sơ đồ khối và nguyên lý hoạt động trước khi thiết kế từng phần.
-- Mỗi thành viên cần ghi rõ điện áp vào/ra, mức logic và cách kết nối của khối mình phụ trách để ghép mạch không bị lệch.
-- Người 3 phụ trách chính việc mô phỏng toàn mạch trên Proteus; các thành viên còn lại cung cấp và kiểm tra mô hình khối của mình.
-- Người 4 phụ trách chính việc lắp mạch thực tế; cả nhóm cùng kiểm tra và hỗ trợ đo đạc.
-- Người 1 tổng hợp nội dung và thống nhất định dạng báo cáo.
-- Sau khi ghép mạch, cả nhóm cùng kiểm tra ba trường hợp ánh sáng: yếu, trung bình và mạnh.
-
 ## 4. Các nội dung cần thực hiện
 
 1. Phân tích yêu cầu đề tài và đề xuất sơ đồ khối.
